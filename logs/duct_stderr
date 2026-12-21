@@ -1,0 +1,75 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:27:38,864 [    INFO] Validating 43 files
+2026-12-21 20:27:51,765 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:51,806 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:53,009 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:53,055 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:53,096 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:53,153 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:53,325 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:53,614 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:30:01,745 [    INFO] [1/43] sub-Thy1-260/sub-Thy1-260_ses-20240417T090000_obj-8489sn_behavior+ophys.nwb: 4 issues
+2026-12-21 20:30:06,041 [    INFO] [2/43] sub-Thy1-260/sub-Thy1-260_ses-20240417T090000_obj-kdsfwd_behavior+ophys.nwb: 4 issues
+2026-12-21 20:30:06,449 [    INFO] [3/43] sub-Thy1-260/sub-Thy1-260_ses-20240417T090000_obj-1mhcnrj_behavior+ophys.nwb: 4 issues
+2026-12-21 20:30:11,944 [    INFO] [4/43] sub-Thy1-260/sub-Thy1-260_ses-20240425T090000_behavior+ophys.nwb: 4 issues
+2026-12-21 20:32:08,651 [    INFO] [5/43] sub-Thy1-152/sub-Thy1-152_ses-20230926T090000_obj-8bp27y_behavior+ophys.nwb: 4 issues
+2026-12-21 20:32:08,819 [    INFO] [6/43] sub-Thy1-152/sub-Thy1-152_ses-20230926T090000_obj-18jynu5_behavior+ophys.nwb: 4 issues
+2026-12-21 20:32:31,580 [    INFO] [7/43] sub-Thy1-152/sub-Thy1-152_ses-20230926T090000_obj-12iz6nv_behavior+ophys.nwb: 4 issues
+2026-12-21 20:34:26,844 [    INFO] [8/43] sub-Thy1-207/sub-Thy1-207_ses-20240401T090000_obj-6aqgx7_behavior+ophys.nwb: 4 issues
+2026-12-21 20:36:04,500 [    INFO] [9/43] sub-Thy1-207/sub-Thy1-207_ses-20231221T090000_behavior+ophys.nwb: 4 issues
+2026-12-21 20:36:45,640 [    INFO] [10/43] sub-Thy1-207/sub-Thy1-207_ses-20240401T090000_obj-xgaoxy_behavior+ophys.nwb: 4 issues
+2026-12-21 20:38:12,967 [    INFO] [11/43] sub-Thy1-207/sub-Thy1-207_ses-20231218T090000_obj-k1vcu1_behavior+ophys.nwb: 4 issues
+2026-12-21 20:38:28,163 [    INFO] [12/43] sub-Thy1-207/sub-Thy1-207_ses-20240110T090000_obj-kefjmy_behavior+ophys.nwb: 4 issues
+2026-12-21 20:38:39,774 [    INFO] [13/43] sub-Thy1-207/sub-Thy1-207_ses-20240115T090000_obj-13a9qiz_behavior+ophys.nwb: 4 issues
+2026-12-21 20:39:39,356 [    INFO] [14/43] sub-Thy1-280/sub-Thy1-280_ses-20240419T100000_obj-32zx1n_behavior+ophys.nwb: 4 issues
+2026-12-21 20:40:26,167 [    INFO] [15/43] sub-Thy1-207/sub-Thy1-207_ses-20240110T090000_obj-o7feza_behavior+ophys.nwb: 4 issues
+2026-12-21 20:40:59,630 [    INFO] [16/43] sub-Thy1-207/sub-Thy1-207_ses-20240115T090000_obj-1aa4jvf_behavior+ophys.nwb: 4 issues
+2026-12-21 20:41:55,042 [    INFO] [17/43] sub-Thy1-280/sub-Thy1-280_ses-20240419T100000_obj-jescg1_behavior+ophys.nwb: 4 issues
+2026-12-21 20:42:09,987 [    INFO] [18/43] sub-Thy1-280/sub-Thy1-280_ses-20240419T100000_obj-10tw1u3_behavior+ophys.nwb: 4 issues
+2026-12-21 20:42:31,741 [    INFO] [19/43] sub-Thy1-207/sub-Thy1-207_ses-20231218T090000_obj-11iwsn7_behavior+ophys.nwb: 4 issues
+2026-12-21 20:42:46,870 [    INFO] [20/43] sub-Thy1-280/sub-Thy1-280_ses-20240416T090000_obj-1nm1zwb_behavior+ophys.nwb: 4 issues
+2026-12-21 20:43:16,631 [    INFO] [21/43] sub-Thy1-280/sub-Thy1-280_ses-20240416T090000_obj-1a7ixff_behavior+ophys.nwb: 4 issues
+2026-12-21 20:45:02,117 [    INFO] [22/43] sub-Thy1-280/sub-Thy1-280_ses-20240416T090000_obj-1hgkcnb_behavior+ophys.nwb: 4 issues
+2026-12-21 20:45:05,754 [    INFO] [23/43] sub-Thy1-153/sub-Thy1-153_ses-20230718T090000_obj-116pq2c_behavior+ophys.nwb: 4 issues
+2026-12-21 20:45:37,842 [    INFO] [24/43] sub-Thy1-153/sub-Thy1-153_ses-20230718T090000_obj-1n2yc3j_behavior+ophys.nwb: 4 issues
+2026-12-21 20:47:31,080 [    INFO] [25/43] sub-Thy1-153/sub-Thy1-153_ses-20230718T090000_obj-w0a7m1_behavior+ophys.nwb: 4 issues
+2026-12-21 20:47:32,470 [    INFO] [26/43] sub-Thy1-222/sub-Thy1-222_ses-20230829T090000_obj-12yfd5k_behavior+ophys.nwb: 4 issues
+2026-12-21 20:47:53,097 [    INFO] [27/43] sub-Thy1-153/sub-Thy1-153_ses-20230718T090000_obj-1o95w57_behavior+ophys.nwb: 4 issues
+2026-12-21 20:47:54,006 [    INFO] [28/43] sub-Thy1-222/sub-Thy1-222_ses-20230830T090000_behavior+ophys.nwb: 4 issues
+2026-12-21 20:48:00,451 [    INFO] [29/43] sub-Thy1-222/sub-Thy1-222_ses-20230829T090000_obj-zp19aa_behavior+ophys.nwb: 4 issues
+2026-12-21 20:49:32,087 [    INFO] [30/43] sub-Thy1-186/sub-Thy1-186_ses-20230712T090000_obj-t6cnpk_behavior+ophys.nwb: 4 issues
+2026-12-21 20:49:37,916 [    INFO] [31/43] sub-Thy1-186/sub-Thy1-186_ses-20230712T090000_obj-1gisgfo_behavior+ophys.nwb: 4 issues
+2026-12-21 20:50:10,304 [    INFO] [32/43] sub-Thy1-186/sub-Thy1-186_ses-20230712T090000_obj-pzrfrt_behavior+ophys.nwb: 4 issues
+2026-12-21 20:51:56,915 [    INFO] [33/43] sub-Thy1-186/sub-Thy1-186_ses-20230712T090000_obj-wy8muf_behavior+ophys.nwb: 4 issues
+2026-12-21 20:54:56,855 [    INFO] [34/43] sub-Thy1-110/sub-Thy1-110_ses-20230926T100000_obj-15u1sbq_behavior+ophys.nwb: 4 issues
+2026-12-21 20:56:07,864 [    INFO] [35/43] sub-Thy1-211/sub-Thy1-211_ses-20240110T100000_obj-10740r5_behavior+ophys.nwb: 4 issues
+2026-12-21 20:56:14,685 [    INFO] [36/43] sub-Thy1-211/sub-Thy1-211_ses-20231218T100000_obj-1wa70rg_behavior+ophys.nwb: 4 issues
+2026-12-21 20:56:16,123 [    INFO] [37/43] sub-Thy1-211/sub-Thy1-211_ses-20231218T100000_obj-1ri272y_behavior+ophys.nwb: 4 issues
+2026-12-21 20:56:16,245 [    INFO] [38/43] sub-Thy1-211/sub-Thy1-211_ses-20240115T100000_obj-cqmah9_behavior+ophys.nwb: 4 issues
+2026-12-21 20:56:43,745 [    INFO] [39/43] sub-Thy1-110/sub-Thy1-110_ses-20230926T100000_obj-yhcjla_behavior+ophys.nwb: 4 issues
+2026-12-21 20:57:44,363 [    INFO] [40/43] sub-Thy1-211/sub-Thy1-211_ses-20240115T100000_obj-4lwdq9_behavior+ophys.nwb: 4 issues
+2026-12-21 20:57:57,292 [    INFO] [41/43] sub-Thy1-211/sub-Thy1-211_ses-20240110T100000_obj-sswca8_behavior+ophys.nwb: 4 issues
+2026-12-21 20:59:20,706 [    INFO] [42/43] sub-Thy1-110/sub-Thy1-110_ses-20230926T100000_obj-hlvys8_behavior+ophys.nwb: 4 issues
+2026-12-21 21:00:32,713 [    INFO] [43/43] sub-Thy1-110/sub-Thy1-110_ses-20230926T100000_obj-1tk2vtt_behavior+ophys.nwb: 4 issues
+2026-12-21 21:00:33,935 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 215
+By severity:
+  WARNING: 172
+  INFO: 43
+By validator:
+  nwbinspector: 172
+  dandi: 43
+By standard:
+  N/A: 172
+  DANDI-LAYOUT: 43
+2026-12-21 21:00:33,936 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.27.36Z-4463.log
+2026-12-21 21:00:34,701 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-21.00.34Z-17792.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
